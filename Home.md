@@ -7,9 +7,9 @@ Welcome to the hhstore.github.io wiki!
 
 ### Web Framework:
 
-- [Flask]()
-- [Tornado]()
-- [Django]()
+- [Flask学习]()
+- [Tornado学习]()
+- [Django学习](https://github.com/hhstore/hhstore.github.io/wiki/django)
 
 
 ## Message Queue:
