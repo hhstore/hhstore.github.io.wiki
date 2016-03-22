@@ -13,3 +13,8 @@
 - 代码最佳实践
 - PEP8规范
 - 单元测试
+
+
+### 单元测试:
+
+- [nose](https://nose.readthedocs.org/en/latest/)
