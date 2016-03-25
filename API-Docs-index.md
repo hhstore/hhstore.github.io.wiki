@@ -11,7 +11,7 @@
 - [mongoengine](http://docs.mongoengine.org/en/latest/index.html)
 - [redis-py](https://redis-py.readthedocs.org/en/latest/)
 - [mq: pika](https://pika.readthedocs.org/)
-- [requests](http://docs.python-requests.org/en/master/)
+- [requests](http://docs.python-requests.org/en/master/) | [requests:中文版](http://docs.python-requests.org/zh_CN/latest/index.html)
 
 ## MessageQueue:
 
@@ -24,5 +24,5 @@
 
 ## git:
 
-- [git-book:中文](https://git-scm.com/book/zh/v2)
+- [git-book:中文版](https://git-scm.com/book/zh/v2)
 
