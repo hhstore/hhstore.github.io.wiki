@@ -11,6 +11,7 @@
 - [mongoengine](http://docs.mongoengine.org/en/latest/index.html)
 - [redis-py](https://redis-py.readthedocs.org/en/latest/)
 - [mq: pika](https://pika.readthedocs.org/)
+- [requests](http://docs.python-requests.org/en/master/)
 
 ## MessageQueue:
 
