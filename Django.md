@@ -14,6 +14,7 @@
     - 青岛大学,在线OJ系统
     - django + docker 等, 代码写的挺清晰, 值得一看.
     - 可以参考复用的代码不少.
+    - 应用celery, OJ判定部分,写的task, 值得学习.
 
 - [mezzanine](https://github.com/stephenmcd/mezzanine/)
     - 注: CMS系统, 这个项目写的不错, 有demo网站

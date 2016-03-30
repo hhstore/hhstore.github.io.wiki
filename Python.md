@@ -14,6 +14,15 @@
 - PEP8规范
 - 单元测试
 
+### 超有价值的 Libs:
+
+- [Python Social Auth](https://github.com/omab/python-social-auth)
+    - 点评: 源码有很多mixin的应用,学习.
+    - 支持 mongodb, django, flask, tornado 各框架登录.
+    - 详细参阅github主页介绍.
+
+
+
 
 ### 单元测试:
 - [unittest]()
