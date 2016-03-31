@@ -1,4 +1,38 @@
 
+## Mac 配置 zsh
+
+### 设置配色主题
+
+- [官网配色主题选择,以及设置](http://iterm2colorschemes.com/)
+
+
+```
+
+To install:
+
+Launch iTerm 2. Get the latest version at iterm2.com
+Type CMD+i
+Navigate to Colors tab
+Click on Load Presets
+Click on Import
+Select the .itermcolors file(s) of the scheme(s) you'd like to use
+Click on Load Presets and choose a color scheme
+
+=============================
+
+- 在主题页,下载压缩包,解压, 导入schemes/ 下全部主题.
+- 选择主题时, 要在 首页选项卡保存一下, 否则关闭后, 恢复之前设置的.并不生效.
+
+
+
+```
+
+
+
+
+
+
+
 ## Mac 安装配置使用 Tmux
 
 
