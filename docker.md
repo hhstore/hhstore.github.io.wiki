@@ -29,6 +29,7 @@ Server:
 ### 安装:
 
 - 方式1: 官网下载安装包
+    - [github-下载bin包](https://github.com/docker/docker/releases)
     - [官方安装教程:](https://docs.docker.com/engine/installation/mac/)
 
 
