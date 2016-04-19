@@ -91,3 +91,19 @@ Ctrl B   ]          # 粘贴
 Ctrl B   space      # （拷贝模式）开始复制
 
 ```
+
+
+## fish 推荐主题
+
+- fish 是另一块不错的shell, 替换原生的.
+- [oh-my-fish - Theme列表](https://github.com/oh-my-fish/oh-my-fish/blob/master/docs/Themes.md)
+ 
+
+
+### 值得推荐的主题:
+
+- Fish Theme: clearance
+- eclm
+- edan
+
+

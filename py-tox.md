@@ -29,7 +29,7 @@
 ## 参考:
 
 - [tox + virtualenv 持续构建python运行环境](https://www.douban.com/note/276841178/)
-
+- [干货! 以正确的方式开源 Python 项目](http://www.oschina.net/translate/open-sourcing-a-python-project-the-right-way)
 
 ## 测试引入图片:
 

@@ -36,7 +36,9 @@ brew install mercurial
 brew install wget
 brew install curl
 
-brew install zsh
+brew install zsh     # shell
+brew install fish    # shell
+brew install grc     # 高亮插件
 brew install tmux
 brew install openssl
 
