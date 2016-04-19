@@ -7,12 +7,14 @@
 - [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/)
 
 
-### tox
+### tox - 自动化测试管理和针对多种解释器配置测试工具
 
 - [tox](https://pypi.python.org/pypi/tox)
+- 允许通过简单的初始化样式配置文件，配置复杂的多参数测试矩阵
 
 
 ### buildbot - 自动构建工具
+
 - [buildbot](http://buildbot.net/)
 
 
@@ -28,7 +30,9 @@
 - [tox + virtualenv 持续构建python运行环境](https://www.douban.com/note/276841178/)
 
 
-## test
+## 测试引入图片:
+
+- 待删除如下图片
 
 
 ![pic](./img/01.png)
