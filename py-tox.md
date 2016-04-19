@@ -10,13 +10,14 @@
 ### tox - 自动化测试管理和针对多种解释器配置测试工具
 
 - [tox](https://pypi.python.org/pypi/tox)
+- [tox - documentation](https://testrun.org/tox/latest/)
 - 允许通过简单的初始化样式配置文件，配置复杂的多参数测试矩阵
 
 
 ### buildbot - 自动构建工具
 
 - [buildbot](http://buildbot.net/)
-
+- [buildbot - tutorial](http://docs.buildbot.net/current/tutorial/)
 
 ### 其他
 
