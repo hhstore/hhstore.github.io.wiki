@@ -1,6 +1,13 @@
 
 # restful API 设计:
 
+## 参考:
+
+- [github-v3接口](https://developer.github.com/v3/)
+- [知乎-撰写安全合格的REST API](https://zhuanlan.zhihu.com/p/20034107)
+- [知乎-REST 架构该怎么生动地理解？](https://www.zhihu.com/question/27785028)
+- [PATCH和PUT方法的区别？](https://segmentfault.com/q/1010000005685904)
+
 
 ## HTTP协议提供了很多methods来操作数据：
 
@@ -21,28 +28,18 @@
 - If-Match：在对某个资源做`PUT/PATCH/DELETE`操作时，服务器应该要求客户端提供`If-Match头`，只有客户端提供的`Etag`与服务器对应资源的Etag一致，才进行操作，否则返回412 precondition failed。这个头非常重要，下文详解。
 
 
-## 参考:
-
-- [github-v3接口](https://developer.github.com/v3/)
-- [](https://zhuanlan.zhihu.com/p/20034107)
-
-
 ## 示例:
 
 - [github-v3 用户接口](https://developer.github.com/v3/users/)
 
 ```
 
-
-
 GET /users/:username
-
 
 # 获取单一登录用户:
 GET /user
 
 PATCH /user
-
 
 # 获取全部用户:
 GET /users
@@ -62,23 +59,17 @@ GET /issues
 # List all issues across owned and member repositories assigned to the authenticated user:
 GET /user/issues
 
-
 # List all issues for a given organization assigned to the authenticated user:
 GET /orgs/:org/issues
-
 
 # List issues for a repository
 GET /repos/:owner/:repo/issues
 
-
-
 # Get a single issue
 GET /repos/:owner/:repo/issues/:number
 
-
 # Create an issue
 POST /repos/:owner/:repo/issues
-
 
 # Edit an issue
 PATCH /repos/:owner/:repo/issues/:number
@@ -86,14 +77,14 @@ PATCH /repos/:owner/:repo/issues/:number
 # Lock an issue
 PUT /repos/:owner/:repo/issues/:number/lock
 
-
 # Unlock an issue
 DELETE /repos/:owner/:repo/issues/:number/lock
 
 
-
 ```
 
-
 - [commits 接口](https://developer.github.com/v3/git/commits/)
+
+
+
 
